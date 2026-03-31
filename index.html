@@ -1,0 +1,93 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>University Student Portal</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="container">
+    <section id="loginCard" class="card">
+      <h1>University Student Portal</h1>
+      <p>Login with your student credentials</p>
+
+      <form id="loginForm" autocomplete="off">
+        <label for="username">Student ID</label>
+        <input id="username" name="username" type="text" required placeholder="e.g. STU1001" />
+
+        <label for="password">Password</label>
+        <input id="password" name="password" type="password" required placeholder="Enter your password" />
+
+        <button type="submit">Login</button>
+      </form>
+
+      <div class="demo-box">
+        <strong>Demo Accounts</strong>
+        <ul>
+          <li>STU1001 / pass123</li>
+          <li>STU1002 / pass456</li>
+        </ul>
+      </div>
+
+      <p id="errorMessage" class="error" aria-live="polite"></p>
+    </section>
+
+    <section id="dashboard" class="hidden">
+      <header class="dashboard-header">
+        <div>
+          <h2 id="welcomeTitle">Welcome</h2>
+          <p id="studentProgram"></p>
+        </div>
+        <button id="logoutBtn" class="secondary">Logout</button>
+      </header>
+
+      <div class="grid two-col">
+        <article class="card stat">
+          <h3>Attendance (Today)</h3>
+          <p id="attendanceValue" class="big-number"></p>
+        </article>
+        <article class="card stat">
+          <h3>Fee Voucher</h3>
+          <p id="feeVoucherStatus" class="big-number"></p>
+          <p id="feeVoucherAmount"></p>
+        </article>
+      </div>
+
+      <div class="grid two-col">
+        <article class="card">
+          <h3>Today's Classes</h3>
+          <ul id="todayClasses" class="list"></ul>
+        </article>
+        <article class="card">
+          <h3>Weekly Class Schedule</h3>
+          <div id="weeklySchedule"></div>
+        </article>
+      </div>
+
+      <article class="card">
+        <h3>Marks</h3>
+        <div class="marks-grid">
+          <div><strong>Assignments:</strong> <span id="assignmentMarks"></span></div>
+          <div><strong>Quiz:</strong> <span id="quizMarks"></span></div>
+          <div><strong>Mid Term:</strong> <span id="midMarks"></span></div>
+          <div><strong>Final Term:</strong> <span id="finalMarks"></span></div>
+        </div>
+      </article>
+
+      <div class="grid two-col">
+        <article class="card stat">
+          <h3>Semester GPA</h3>
+          <p id="semesterGpa" class="big-number"></p>
+        </article>
+        <article class="card stat">
+          <h3>CGPA</h3>
+          <p id="cgpa" class="big-number"></p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
